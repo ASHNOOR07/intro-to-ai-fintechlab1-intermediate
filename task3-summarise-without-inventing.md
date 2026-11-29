@@ -79,7 +79,7 @@ This task covers translating a formal customer notification into Hindi, performi
 
 ### 2. Partner Bank Escalation Email
 ```text
-Subject: Update Required for Delayed Settlement – [Settlement ID]
+Subject: Update Required for Delayed Settlement – 112233
 
 Dear Partner Bank Operations Team,
 
@@ -88,6 +88,6 @@ We are writing to inform you that the settlement for [Settlement ID], dated [Set
 The related batch ID is [Batch ID] and the merchant ID is [Merchant ID]. Please tell us if you need any documents or details from our side. We request you to look into this matter and share an update.
 
 Regards,
-[Name]
+Ashnoor kaur
 Operations Executive
-[Company Name]
+taran.interprise
